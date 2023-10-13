@@ -8,4 +8,5 @@
     - radio 1: https://www.bbc.co.uk/sounds/play/live:bbc_radio_one
     - radio 2: https://www.bbc.co.uk/sounds/play/live:bbc_radio_two
     - world service: https://www.bbc.co.uk/sounds/play/live:bbc_world_service
+    - radio 4: https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm
 
