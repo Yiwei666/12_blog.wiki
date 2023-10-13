@@ -15,3 +15,4 @@
 # Live Videos
 
 - abcNews Live: https://abcnews.go.com/Live
+- CNN10: https://www.youtube.com/@CNN10
