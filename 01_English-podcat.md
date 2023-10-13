@@ -2,6 +2,7 @@
 # English podcast
 
 - Englishpod：https://archive.org/details/englishpod_all
+- Scientific American podcast: https://www.scientificamerican.com/podcasts/
 - BBC Earth Podcast: https://www.bbcearth.com/podcast
 - BBC world service: https://www.bbc.co.uk/sounds
     - radio 1: https://www.bbc.co.uk/sounds/play/live:bbc_radio_one
