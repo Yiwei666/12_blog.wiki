@@ -5,10 +5,10 @@
 - Scientific American podcast: https://www.scientificamerican.com/podcasts/
 - BBC Earth Podcast: https://www.bbcearth.com/podcast
 - BBC world service: https://www.bbc.co.uk/sounds
-    - radio 1: https://www.bbc.co.uk/sounds/play/live:bbc_radio_one
-    - radio 2: https://www.bbc.co.uk/sounds/play/live:bbc_radio_two
-    - world service: https://www.bbc.co.uk/sounds/play/live:bbc_world_service
-    - radio 4: https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm
+    - radio 1 (流行音乐): https://www.bbc.co.uk/sounds/play/live:bbc_radio_one
+    - radio 2 (成人流行音乐): https://www.bbc.co.uk/sounds/play/live:bbc_radio_two
+    - radio 4 (新闻、文化、戏剧和喜剧节目): https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm
+    - world service (国际新闻和文化节目): https://www.bbc.co.uk/sounds/play/live:bbc_world_service
 - CNN: https://www.cnn.com/audio
 
 
