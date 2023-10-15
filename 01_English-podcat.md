@@ -25,7 +25,7 @@
 - Great big story: https://www.youtube.com/@GreatBigStory
 
 
-# BOOK
+# Book
 
 - 《Word Smart》
 - 《Verbal Advantage》
