@@ -10,12 +10,13 @@
     - radio 4 (新闻、文化、戏剧和喜剧节目): https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm
     - world service (国际新闻和文化节目): https://www.bbc.co.uk/sounds/play/live:bbc_world_service
 - CNN: https://www.cnn.com/audio
-- VOA：https://www.voanews.com/
+
 
 
 # Live Videos
 
 - abcNews Live: https://abcnews.go.com/Live
+- VOA：https://www.voanews.com/
 - CNN10: https://www.youtube.com/@CNN10
 - Peppa pig: https://www.youtube.com/@PeppaPigOfficial
 - Studio classroom: https://www.youtube.com/@SCStudioclassroomCom
