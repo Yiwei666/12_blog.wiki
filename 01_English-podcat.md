@@ -25,7 +25,12 @@
 - Great big story: https://www.youtube.com/@GreatBigStory
 
 
+# BOOK
 
+- 《Word Smart》
+- 《Verbal Advantage》
+- 《Word Power Made Easy》
+- 
 
 
 
