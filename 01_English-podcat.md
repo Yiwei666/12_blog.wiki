@@ -10,6 +10,7 @@
     - radio 4 (新闻、文化、戏剧和喜剧节目): https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm
     - world service (国际新闻和文化节目): https://www.bbc.co.uk/sounds/play/live:bbc_world_service
 - CNN: https://www.cnn.com/audio
+- VOA：https://www.voanews.com/
 
 
 # Live Videos
