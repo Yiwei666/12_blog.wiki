@@ -11,7 +11,7 @@
     - world service (国际新闻和文化节目): https://www.bbc.co.uk/sounds/play/live:bbc_world_service
 - CNN: https://www.cnn.com/audio
 - New york times audio: https://www.nytimes.com/by/new-york-times-audio
-
+- NPR Podcasts & Shows: https://www.npr.org/podcasts-and-shows/
 
 
 # Live Videos
