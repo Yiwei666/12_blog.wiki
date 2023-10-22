@@ -12,6 +12,7 @@
 - CNN: https://www.cnn.com/audio
 - New york times audio: https://www.nytimes.com/by/new-york-times-audio
 - NPR Podcasts & Shows: https://www.npr.org/podcasts-and-shows/
+- VOA: https://learningenglish.voanews.com/
 
 
 # Live Videos
