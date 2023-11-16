@@ -1,4 +1,4 @@
-# 1. 安装tor
+# 1. ubuntu安装tor
 
 ```
 $ sudo apt update
