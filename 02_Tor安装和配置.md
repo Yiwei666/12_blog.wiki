@@ -96,12 +96,12 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
             {
                 "type": "field",
                 "outboundTag": "my-tor",
-                "domain": ["onion"],
+                "domain": ["onion"],         // 匹配onion域名后缀，放在默认路由规则之前
                 "network": "tcp"
             },
             {
                 "type": "field",
-                "outboundTag": "default",
+                "outboundTag": "default",    // 默认主出站规则，通常放最后
                 "network": "udp,tcp"
             }
         ]
