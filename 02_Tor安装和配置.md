@@ -39,6 +39,76 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
             },
 ```
 
+- 出站协议和路由规则示例
+
+```
+ "outbounds": [
+        {
+            "tag": "default",
+            "protocol": "freedom"
+        },
+        {
+            "tag":"socks_out",
+            "protocol": "socks",
+            "settings": {
+                "servers": [
+                     {
+                        "address": "127.0.0.1",
+                        "port": 40000
+                    }
+                ]
+            }
+        },
+        {
+            "tag":"my-tor",
+            "protocol": "socks",
+            "settings": {
+                "servers": [
+                     {
+                        "address": "127.0.0.1",
+                        "port": 9050
+                    }
+                ]
+            }
+        }
+    ],
+    "routing": {
+        "rules": [
+            {
+                "type": "field",
+                "outboundTag": "socks_out",
+                "domain": [
+                  "openai.com",
+                  "api.openai.com",
+                  "beta.openai.com",
+                  "blog.openai.com",
+                  "cdn.openai.com",
+                  "s3-us-west-2.amazonaws.com",
+                  "chat.openai.com",
+                  "ip138.com",
+                  "bing.com",
+                  "scholar.google.com",
+                  "whoer.net",
+                  "phind.com",
+                  "github.com"
+                    ]
+            },
+            {
+                "type": "field",
+                "outboundTag": "my-tor",
+                "domain": ["onion"],
+                "network": "tcp"
+            },
+            {
+                "type": "field",
+                "outboundTag": "default",
+                "network": "udp,tcp"
+            }
+        ]
+    }
+```
+
+
 
 ### 参考资料
 
