@@ -108,8 +108,10 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
     }
 ```
 
+**注意：在路由规则配置中，Tor路由规则（匹配onion域名后缀）一定要放在默认路由规则之前（default采用freedom，通常放在最后，作为流量主出站规则）**
 
 
 ### 参考资料
 
 - https://cn.linux-console.net/?p=10221
+- v2ray路由功能：https://www.v2ray.com/chapter_02/03_routing.html
