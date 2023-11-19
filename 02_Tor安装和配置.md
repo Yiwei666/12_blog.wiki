@@ -13,10 +13,6 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
 
 - outbounds
 
-**注意：在包含多个出口协议的情况下，只会以 outbounds 中的第一个出口作为默认的出口**
-
-参考：https://toutyrater.github.io/basic/routing/
-
 ```json
         {
             "tag":"my-tor",
@@ -44,6 +40,10 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
 ```
 
 - 出站协议和路由规则示例
+
+**注意：在包含多个出口协议的情况下，只会以 outbounds 中的第一个出口作为默认的出口**
+
+参考：https://toutyrater.github.io/basic/routing/
 
 ```json
  "outbounds": [
