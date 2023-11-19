@@ -60,7 +60,7 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
             }
         },
         {
-            "tag":"my-tor",
+            "tag":"my-tor",                  // 添加Tor出站协议
             "protocol": "socks",
             "settings": {
                 "servers": [
