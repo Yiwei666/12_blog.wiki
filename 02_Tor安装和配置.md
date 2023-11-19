@@ -1,6 +1,6 @@
 # 1. ubuntu安装tor
 
-```
+```bash
 $ sudo apt update
 $ sudo apt install tor
 $ ss -nlt                                                # 查看9050端口上tor是否运行
