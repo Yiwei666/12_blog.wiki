@@ -13,7 +13,7 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
 
 - outbounds
 
-```
+```json
         {
             "tag":"my-tor",
             "protocol": "socks",
@@ -30,7 +30,7 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
 
 - 路由规则
 
-```
+```json
             {
                 "type": "field",
                 "outboundTag": "my-tor",
@@ -41,7 +41,7 @@ $ torsocks wget -qO - https://api.ipify.org; echo        # 查看代理ip
 
 - 出站协议和路由规则示例
 
-```
+```json
  "outbounds": [
         {
             "tag": "default",
