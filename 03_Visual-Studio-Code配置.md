@@ -11,7 +11,9 @@ VS Code 中各种编程语言的配置
 1. 点击左侧的“设置”图标（齿轮状图标），或者按下 `Ctrl + ,` 快捷键，以打开用户设置。
 1. 在右上角找到`“打开设置（JSON）”`图标（从右往左第三个图标），点击进入 JSON 格式的设置文件。
 
-
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240103-155610.png" alt="Image Description" width="800">
+</p>
 
 
 
