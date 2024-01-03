@@ -15,7 +15,7 @@ VS Code 中各种编程语言的配置
 <img src="https://19640810.xyz/05_image/01_imageHost/20240103-155610.png" alt="Image Description" width="800">
 </p>
 
-默认内容如下：
+- 默认内容如下：
 
 ```json
 {
@@ -34,11 +34,31 @@ VS Code 中各种编程语言的配置
 
 4. 在上述`settings.json`中输入`code-runner.executorMap`，会自动补全该设置对应的内容，将python对应部分设置为如下即可
 
+注意：code-runner.executorMap 是一个用于配置不同编程语言执行器的设置。这个设置允许你为每种支持的编程语言指定一个执行器，以便在运行代码时使用特定的执行环境。
+
 ```json
 "python": "set PYTHONIOENCODING=utf8 && python"
 ```
 
-修改后的完整设置如下：
+这行代码主要有两部分：
+
+- `set PYTHONIOENCODING=utf8`：
+  - `set` 是 Windows 命令行中用于设置环境变量的命令。
+  - `PYTHONIOENCODING` 是 Python 中用于指定标准输入、输出和错误流的字符编码的环境变量。
+  - utf8 表示设置编码为 UTF-8。
+
+所以这一部分的作用是设置 Python 运行时的字符编码为 UTF-8。
+
+- `&&`：
+  - 在命令行中，&& 是用于执行多个命令并确保前一个命令成功执行后才执行后一个命令。
+
+- python：
+  - 这是启动 Python 解释器的命令。
+
+因此，整个命令的作用是在运行 Python 之前，设置 Python 的输入输出编码为 UTF-8。这可以帮助确保在 Python 中正确处理 Unicode 字符，特别是在处理非英文字符时，避免出现乱码问题。
+
+
+- 修改后的完整设置如下：
 
 ```json
 {
@@ -111,7 +131,7 @@ VS Code 中各种编程语言的配置
 }
 ```
 
-注意：code-runner.executorMap 是一个用于配置不同编程语言执行器的设置。这个设置允许你为每种支持的编程语言指定一个执行器，以便在运行代码时使用特定的执行环境。
+
 
 # 2. PHP
 
