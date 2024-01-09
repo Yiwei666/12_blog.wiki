@@ -1,9 +1,10 @@
 # 1. VS code界面
 
-打开终端窗口：
-转到菜单栏中的“View”（视图）。
-选择“Terminal”（终端）。
-或者，您可以使用快捷键 Ctrl + （Windows/Linux）或 Cmd + （Mac）来切换终端窗口的可见性。
+### 1. 打开终端窗口
+
+- 转到菜单栏中的“View”（视图）。
+- 选择“Terminal”（终端）。
+- 或者，您可以使用快捷键 Ctrl + （Windows/Linux）或 Cmd + （Mac）来切换终端窗口的可见性。
 
 
 
