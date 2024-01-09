@@ -143,7 +143,7 @@ VS Code 中各种编程语言的配置
 
 ### 1. 安装编译器
 
-
+在windows系统中安装 MinGW-W64 即可
 
 ### 2. vs code 调试
 
