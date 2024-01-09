@@ -1,7 +1,14 @@
+# 1. VS code界面
 
-VS Code 中各种编程语言的配置
+打开终端窗口：
+转到菜单栏中的“View”（视图）。
+选择“Terminal”（终端）。
+或者，您可以使用快捷键 Ctrl + （Windows/Linux）或 Cmd + （Mac）来切换终端窗口的可见性。
 
-# 1. Python
+
+
+
+# 2. Python
 
 ### 1. 解决输出中无法正确解析中文字符的问题
 
@@ -134,12 +141,12 @@ VS Code 中各种编程语言的配置
 
 - 参考资料：https://developer.aliyun.com/article/1054510
 
-# 2. PHP
+# 3. PHP
 
 
 
 
-# 3. C/C++
+# 4. C/C++
 
 ### 1. 安装编译器
 
@@ -156,13 +163,13 @@ VS Code 中各种编程语言的配置
 4. 即可在`终端`中看到代码相应输出和交互
 
 
-# 4. Go
+# 5. Go
 
 
 
 
 
-# 5. Java
+# 6. Java
 
 
 
