@@ -4,8 +4,14 @@
 
 - 转到菜单栏中的“View”（视图）。
 - 选择“Terminal”（终端）。
-- 或者，您可以使用快捷键 Ctrl + （Windows/Linux）或 Cmd + （Mac）来切换终端窗口的可见性。
+- 或者，您可以使用快捷键 Ctrl+`
 
+
+### 2. 快捷键
+
+查看输出：Ctrl+Shift+U
+
+查看终端：Ctrl+`
 
 
 
