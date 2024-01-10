@@ -43,6 +43,7 @@
     "editor.inlineSuggest.enabled": true,
     "workbench.editor.empty.hint": "hidden",
     "files.autoGuessEncoding": true
+}
 ```
 
 
