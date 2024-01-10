@@ -179,6 +179,37 @@
 
 # 6. Java
 
+### 1. JavaFX配置
+
+- JavaFX是Java平台上用于构建富客户端应用程序的图形用户界面（GUI）工具包，具有丰富的图形、多媒体和事件处理功能，支持灵活的布局管理和CSS样式定义，实现了跨平台性，可在不同操作系统上运行。它提供了强大的2D和3D图形绘制功能，使开发者能够创建现代、交互式且具吸引力的用户界面，适用于各种应用场景，包括企业级应用、桌面应用和嵌入式系统。
+
+- JavaFX下载网址：https://gluonhq.com/products/javafx/
+
+
+
+### 参考资料
+
+1. https://blog.csdn.net/look_kool/article/details/121546855
+
+2. https://www.komiblog.top/archives/vscode%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AEjavafx
+
+3. https://blog.csdn.net/weixin_38857113/article/details/134152966
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
