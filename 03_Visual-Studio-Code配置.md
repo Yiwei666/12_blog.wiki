@@ -190,9 +190,7 @@
 ### 参考资料
 
 1. https://blog.csdn.net/look_kool/article/details/121546855
-
 2. https://www.komiblog.top/archives/vscode%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AEjavafx
-
 3. https://blog.csdn.net/weixin_38857113/article/details/134152966
 
 
