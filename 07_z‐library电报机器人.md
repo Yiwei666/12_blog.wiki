@@ -21,6 +21,12 @@
 
 ### 2. BotFather机器人管理
 
+- telegram机器人手册：https://core.telegram.org/bots
+- 机器人创建教程：https://core.telegram.org/bots/tutorial
+
+在BotFather窗口中输入以下命令可以执行对应操作
+
+`/mybots`列出创建的所有机器人
 
 
 
