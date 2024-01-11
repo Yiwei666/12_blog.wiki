@@ -4,3 +4,6 @@
 
 2. 翻到个人资料页最下方，点击个人电报机器人中的`现在就试试！`，按照如下指导进行操作。
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240111-162522.png" alt="Image Description" width="500">
+</p>
