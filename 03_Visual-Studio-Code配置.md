@@ -183,14 +183,61 @@
 
 - JavaFX是Java平台上用于构建富客户端应用程序的图形用户界面（GUI）工具包，具有丰富的图形、多媒体和事件处理功能，支持灵活的布局管理和CSS样式定义，实现了跨平台性，可在不同操作系统上运行。它提供了强大的2D和3D图形绘制功能，使开发者能够创建现代、交互式且具吸引力的用户界面，适用于各种应用场景，包括企业级应用、桌面应用和嵌入式系统。
 
-1. 下载 JavaFX的压缩包，链接如下，[openjfx-21.0.1_windows-x64_bin-sdk](https://gluonhq.com/products/javafx/)
+1. 下载 JavaFX的压缩包，链接如下
 
 - JavaFX下载网址：https://gluonhq.com/products/javafx/
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240113-155138.png" alt="Image Description" width="600">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240113-155138.png" alt="Image Description" width="800">
 </p>
 
+2. 对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录
+
+```
+D:.
+│  src.zip
+│
+├─bin
+│      api-ms-win-core-console-l1-1-0.dll
+│      api-ms-win-core-console-l1-2-0.dll
+│      api-ms-win-core-datetime-l1-1-0.dll
+│      api-ms-win-core-debug-l1-1-0.dll
+│      api-ms-win-core-errorhandling-l1-1-0.dll
+│      ...
+│
+├─legal
+│  ├─javafx.base
+│  │      ADDITIONAL_LICENSE_INFO
+│  │      ASSEMBLY_EXCEPTION
+│  │      LICENSE
+│  │
+│  ├─javafx.controls
+│  │ ...
+│  ├─javafx.swing
+│  │      ADDITIONAL_LICENSE_INFO
+│  │      ASSEMBLY_EXCEPTION
+│  │      LICENSE
+│  │
+│  └─javafx.web
+│          ADDITIONAL_LICENSE_INFO
+│          ASSEMBLY_EXCEPTION
+│          icu_web.md
+│          libxml2.md
+│          libxslt.md
+│          LICENSE
+│          webkit.md
+│
+└─lib
+        javafx-swt.jar
+        javafx.base.jar
+        javafx.controls.jar
+        javafx.fxml.jar
+        javafx.graphics.jar
+        javafx.media.jar
+        javafx.properties
+        javafx.swing.jar
+        javafx.web.jar
+```
 
 
 
