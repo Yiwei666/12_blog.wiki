@@ -268,7 +268,7 @@ public class Main{
 这段代码是一个主类（Main class），它使用 JavaFX 的 `Application.launch` 方法来启动 `JavaFX_Sample` 类的应用程序。这种结构是为了符合 JavaFX 应用程序的要求。
 
 
-4. **编写`JavaFX_Sample`类的应用程序**
+4. **编写子类`JavaFX_Sample`的应用程序**
 
 ```java
 import javafx.application.Application;
