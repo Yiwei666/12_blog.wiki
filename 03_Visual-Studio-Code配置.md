@@ -193,51 +193,15 @@
 
 2. 对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录
 
+复制`bin`文件夹和`lib`文件夹到你在 vscode 上所写的Java的文件夹中去
+
 ```
-D:.
-│  src.zip
-│
-├─bin
-│      api-ms-win-core-console-l1-1-0.dll
-│      api-ms-win-core-console-l1-2-0.dll
-│      api-ms-win-core-datetime-l1-1-0.dll
-│      api-ms-win-core-debug-l1-1-0.dll
-│      api-ms-win-core-errorhandling-l1-1-0.dll
-│      ...
-│
-├─legal
-│  ├─javafx.base
-│  │      ADDITIONAL_LICENSE_INFO
-│  │      ASSEMBLY_EXCEPTION
-│  │      LICENSE
-│  │
-│  ├─javafx.controls
-│  │ ...
-│  ├─javafx.swing
-│  │      ADDITIONAL_LICENSE_INFO
-│  │      ASSEMBLY_EXCEPTION
-│  │      LICENSE
-│  │
-│  └─javafx.web
-│          ADDITIONAL_LICENSE_INFO
-│          ASSEMBLY_EXCEPTION
-│          icu_web.md
-│          libxml2.md
-│          libxslt.md
-│          LICENSE
-│          webkit.md
-│
-└─lib
-        javafx-swt.jar
-        javafx.base.jar
-        javafx.controls.jar
-        javafx.fxml.jar
-        javafx.graphics.jar
-        javafx.media.jar
-        javafx.properties
-        javafx.swing.jar
-        javafx.web.jar
+bin
+legal
+lib
+src.zip
 ```
+
 
 
 
