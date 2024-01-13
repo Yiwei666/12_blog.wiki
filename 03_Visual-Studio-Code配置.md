@@ -203,6 +203,18 @@ src.zip
 ```
 
 
+- **打开`.vscode`文件夹中的`setting.json`文件，设置java源代码，编译文件，以及库文件所在的路径**
+
+```json
+{
+    "java.project.sourcePaths": ["src", "."],
+    "java.project.outputPath": "test",
+    "java.project.referencedLibraries": ["lib/*.jar"]
+}
+```
+
+
+
 3. **编写主类`Main.java`**
 
 注意：`Application.launch(JavaFX_Sample.class)`语句中括号中的参数`.class`前的要与写的第一个程序的Java程序名一样
