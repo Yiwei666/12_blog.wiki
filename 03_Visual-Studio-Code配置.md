@@ -193,7 +193,7 @@
 
 2. 对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录
 
-复制`bin`文件夹和`lib`文件夹到你在 vscode 上所写的Java的文件夹中去
+复制`bin`文件夹和`lib`文件夹到 vscode 所写的Java项目文件夹中
 
 ```
 bin
