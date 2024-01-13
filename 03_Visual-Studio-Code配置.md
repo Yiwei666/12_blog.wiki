@@ -202,7 +202,20 @@ lib
 src.zip
 ```
 
+3. 编写主类`Main.java`
 
+注意：`Application.launch(SimpleWebBrowserJavaFX.class)`语句中括号中的参数`.class`前的要与写的第一个程序的Java程序名一样
+
+```java
+import javafx.application.Application;
+public class Main{
+    public static void main(String []args){
+        Application.launch(SimpleWebBrowserJavaFX.class);
+    }
+}
+```
+
+这段代码是一个主类（Main class），它使用 JavaFX 的 `Application.launch` 方法来启动 `SimpleWebBrowserJavaFX` 类的应用程序。这种结构是为了符合 JavaFX 应用程序的要求。
 
 
 
