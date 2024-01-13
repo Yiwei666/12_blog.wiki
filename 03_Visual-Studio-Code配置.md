@@ -208,7 +208,7 @@ src.zip
 ```json
 {
     "java.project.sourcePaths": ["src", "."],
-    "java.project.outputPath": "test",
+    "java.project.outputPath": "bin_output",
     "java.project.referencedLibraries": ["lib/*.jar"]
 }
 ```
