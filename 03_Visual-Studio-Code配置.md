@@ -202,20 +202,62 @@ lib
 src.zip
 ```
 
+
 3. 编写主类`Main.java`
 
-注意：`Application.launch(SimpleWebBrowserJavaFX.class)`语句中括号中的参数`.class`前的要与写的第一个程序的Java程序名一样
+注意：`Application.launch(JavaFX_Sample.class)`语句中括号中的参数`.class`前的要与写的第一个程序的Java程序名一样
 
 ```java
 import javafx.application.Application;
 public class Main{
     public static void main(String []args){
-        Application.launch(SimpleWebBrowserJavaFX.class);
+        Application.launch(JavaFX_Sample.class);
     }
 }
 ```
 
-这段代码是一个主类（Main class），它使用 JavaFX 的 `Application.launch` 方法来启动 `SimpleWebBrowserJavaFX` 类的应用程序。这种结构是为了符合 JavaFX 应用程序的要求。
+这段代码是一个主类（Main class），它使用 JavaFX 的 `Application.launch` 方法来启动 `JavaFX_Sample` 类的应用程序。这种结构是为了符合 JavaFX 应用程序的要求。
+
+
+4. 编写`JavaFX_Sample`类的应用程序
+
+```java
+import javafx.application.Application;
+import javafx.scene.Scene;
+import javafx.scene.control.Label;
+import javafx.scene.layout.StackPane;
+import javafx.stage.Stage;
+ 
+public class JavaFX_Sample extends Application {
+ 
+    @Override
+    public void start(Stage primaryStage) {
+        // 创建一个标签控件
+        Label label = new Label("Hello, JavaFX!");
+ 
+        // 创建一个面板并将标签添加到面板中
+        StackPane root = new StackPane();
+        root.getChildren().add(label);
+ 
+        // 创建一个场景并将面板添加到场景中
+        Scene scene = new Scene(root, 300, 250);
+ 
+        // 设置舞台的标题和场景，然后显示舞台
+        primaryStage.setTitle("Simple JavaFX Application");
+        primaryStage.setScene(scene);
+        primaryStage.show();
+    }
+ 
+    public static void main(String[] args) {
+        launch(args);
+    }
+}
+```
+
+5. 调试运行`Main.java`程序，输出`Hello, JavaFX!`
+
+
+
 
 
 
