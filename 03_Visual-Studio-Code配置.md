@@ -203,7 +203,7 @@ src.zip
 ```
 
 
-- **打开`.vscode`文件夹中的`setting.json`文件，设置java源代码，编译文件，以及库文件所在的路径**
+- 打开`.vscode`文件夹中的`setting.json`文件，设置java源代码，编译文件，以及库文件所在的路径
 
 ```json
 {
