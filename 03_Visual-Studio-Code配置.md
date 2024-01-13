@@ -183,7 +183,7 @@
 
 - JavaFX是Java平台上用于构建富客户端应用程序的图形用户界面（GUI）工具包，具有丰富的图形、多媒体和事件处理功能，支持灵活的布局管理和CSS样式定义，实现了跨平台性，可在不同操作系统上运行。它提供了强大的2D和3D图形绘制功能，使开发者能够创建现代、交互式且具吸引力的用户界面，适用于各种应用场景，包括企业级应用、桌面应用和嵌入式系统。
 
-1. 下载 JavaFX的压缩包，链接如下
+1. **下载 JavaFX的压缩包，链接如下**
 
 - JavaFX下载网址：https://gluonhq.com/products/javafx/
 
@@ -191,7 +191,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240113-155138.png" alt="Image Description" width="800">
 </p>
 
-2. 对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录
+2. **对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录**
 
 复制`bin`文件夹和`lib`文件夹到 vscode 所写的Java项目文件夹中
 
@@ -203,7 +203,7 @@ src.zip
 ```
 
 
-3. 编写主类`Main.java`
+3. **编写主类`Main.java`**
 
 注意：`Application.launch(JavaFX_Sample.class)`语句中括号中的参数`.class`前的要与写的第一个程序的Java程序名一样
 
@@ -219,7 +219,7 @@ public class Main{
 这段代码是一个主类（Main class），它使用 JavaFX 的 `Application.launch` 方法来启动 `JavaFX_Sample` 类的应用程序。这种结构是为了符合 JavaFX 应用程序的要求。
 
 
-4. 编写`JavaFX_Sample`类的应用程序
+4. **编写`JavaFX_Sample`类的应用程序**
 
 ```java
 import javafx.application.Application;
@@ -254,7 +254,7 @@ public class JavaFX_Sample extends Application {
 }
 ```
 
-5. 调试运行`Main.java`程序，输出`Hello, JavaFX!`
+5. **调试运行`Main.java`程序，输出`Hello, JavaFX!`**
 
 
 
