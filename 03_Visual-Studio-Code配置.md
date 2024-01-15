@@ -193,9 +193,11 @@
 
 # 4. C/C++
 
+
 ### 1. 安装编译器
 
 在windows系统中安装 MinGW-W64 即可
+
 
 ### 2. vs code 调试
 
@@ -228,9 +230,9 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240113-155138.png" alt="Image Description" width="800">
 </p>
 
-2. **对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩，得到如下所示解压缩目录**
+2. **对压缩包`openjfx-21.0.1_windows-x64_bin-sdk`解压缩**
 
-复制`bin`文件夹和`lib`文件夹到 vscode 所写的Java项目文件夹中
+得到如下所示解压缩目录，复制`bin`文件夹和`lib`文件夹到 vscode 所写的Java项目文件夹中
 
 ```
 bin
