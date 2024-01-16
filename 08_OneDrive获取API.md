@@ -74,7 +74,7 @@
 ### 参考资料
 
 1. OneDrive API 申请：https://kkxz.xyz/index.php/archives/83.html
-
+2. Onedrive云存储自建API：https://blog.csdn.net/Roger_Spencer/article/details/134001696
 
 
 
