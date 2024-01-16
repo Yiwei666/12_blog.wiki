@@ -58,6 +58,11 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-175108.png" alt="Image Description" width="700">
 </p>
 
+选择相应权限，可在搜索栏中快速检索权限
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240116-175734.png" alt="Image Description" width="700">
+</p>
 
 添加如下所示的6个权限
 
