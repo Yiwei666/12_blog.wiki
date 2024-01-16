@@ -44,6 +44,14 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173545.png" alt="Image Description" width="700">
 </p>
 
+7. 设置API权限
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240116-174848.png" alt="Image Description" width="700">
+</p>
+
+
+
 
 ### 参考资料
 
