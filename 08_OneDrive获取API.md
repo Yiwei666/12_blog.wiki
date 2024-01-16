@@ -46,11 +46,17 @@
 
 7. 设置API权限
 
+点击 Microsofr Graph
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-174848.png" alt="Image Description" width="700">
 </p>
 
+选择`委托的权限`
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240116-175108.png" alt="Image Description" width="700">
+</p>
 
 
 ### 参考资料
