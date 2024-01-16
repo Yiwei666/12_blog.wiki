@@ -31,6 +31,16 @@
 </p>
 
 
+5. 点击证书和密码，获取客户端密码
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240116-173242.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
 ### 参考资料
 
 1. OneDrive API 申请：https://kkxz.xyz/index.php/archives/83.html
