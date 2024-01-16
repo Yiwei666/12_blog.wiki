@@ -15,6 +15,8 @@
 
 3. 注册应用程序
 
+填写名称，选择账户类型以及重定向URL，参考图中参数进行设置
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171551.png" alt="Image Description" width="700">
 </p>
