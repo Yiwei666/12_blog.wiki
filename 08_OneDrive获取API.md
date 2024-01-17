@@ -391,8 +391,17 @@ e/n/d/r/c/s/q> q
 
 ```
 
+- 上传测试，替换`do1-1`为上述创建的远程name，提前在onedrive上创建好`01_test/`目录
 
+在本地创建一个文本文件，然后通过 rclone 工具将该文件复制到远程位置的指定目录下。
 
+```sh
+echo "Hello, this is a test file" > test.txt && rclone copy test.txt do1-1:01_test/
+```
+
+- `echo "Hello, this is a test file" > test.txt`: 创建一个名为 "test.txt" 的文本文件，并将字符串 "Hello, this is a test file" 写入该文件。
+
+- `rclone copy test.txt do1-1:01_test/`: 使用 rclone 工具将本地的 "test.txt" 文件复制到远程位置 "do1-1" 下的 "01_test" 目录中。
 
 
 ### 参考资料
