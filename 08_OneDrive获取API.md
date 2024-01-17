@@ -136,6 +136,8 @@ Now run "rclone config" for setup. Check https://rclone.org/docs/ for more detai
 
 ### 3. 云服务器配置rclone
 
+1. 输入如下命令进行rclone配置
+
 ```
 rclone config
 ```
@@ -148,10 +150,18 @@ n) New remote
 s) Set configuration password
 q) Quit config
 n/s/q> n
+```
 
+2. `n/s/q> `选择`n`，新建一个远程连接，下面提示输入自定义远程连接的名字`do1-1`
+
+```
 Enter name for new remote.
 name> do1-1
+```
 
+3. 然后会列出多种云存储服务，输入`Microsoft OneDrive`对应的序号 34 即可
+
+```
 Option Storage.
 Type of storage to configure.
 Choose a number from below, or type in your own value.
@@ -267,7 +277,11 @@ Choose a number from below, or type in your own value.
    \ (premiumizeme)
 56 / seafile
    \ (seafile)
+```
 
+4. 接下来提示输入`客户端ID`和`客户端密码`，将onedrive api申请时获取的client_id和client_secret输入即可
+
+```
 Option client_id.
 OAuth Client Id.
 Leave blank normally.
@@ -279,7 +293,11 @@ OAuth Client Secret.
 Leave blank normally.
 Enter a value. Press Enter to leave empty.
 client_secret> 69xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
 
+5. 提示选择onedrive云服务的区域，选择`Microsoft Cloud Global`对应的序号1即可
+
+```
 Option region.
 Choose national cloud region for OneDrive.
 Choose a number from below, or type in your own string value.
@@ -293,12 +311,20 @@ Press Enter for the default (global).
  4 / Azure and Office 365 operated by Vnet Group in China
    \ (cn)
 region> 1
+```
 
+6. 提示是否需要进行高级配置，选择 n 对应的 No 即可
+
+```
 Edit advanced config?
 y) Yes
 n) No (default)
 y/n> n
+```
 
+7. 提示是否要用web浏览器进行rclone对远程连接的验证？由于是在ubuntu云服务器上操作，选择 n 即可，后续可以通过token进行验证
+
+```
 Use web browser to automatically authenticate rclone with remote?
  * Say Y if the machine running rclone has a web browser you can use
  * Say N if running rclone on a (remote) machine without web browser access
@@ -307,7 +333,11 @@ If not sure try Y. If Y failed, try N.
 y) Yes (default)
 n) No
 y/n> n
+```
 
+8. 提示输入token进行验证，将之前获取的`{"xxxxxxxxxxxxxxxxxxxxxx"}`token输入即可
+
+```
 Option config_token.
 For this to work, you will need rclone available on a machine that has
 a web browser available.
@@ -318,7 +348,11 @@ version recommended):
 Then paste the result.
 Enter a value.
 config_token> {"access_token":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","expiry":"2024-01-17T17:17:36.4788128+08:00"}
+```
 
+9. 选择验证类型，结合自身情况，选择` 1 / OneDrive Personal or Business`即可
+
+```
 Option config_type.
 Type of connection
 Choose a number from below, or type in an existing string value.
@@ -340,7 +374,11 @@ Press Enter for the default (onedrive).
  7 | E.g. /teams/hr
    \ (path)
 config_type> 1
+```
 
+10. 接着需要进一步选择核对自己的onedrive账户
+
+```
 Option config_driveid.
 Select drive you want to use
 Choose a number from below, or type in your own string value.
@@ -357,7 +395,11 @@ URL: https://onedrive.live.com/?cid=xxxxxxxxxxxxxxxxx
 y) Yes (default)
 n) No
 y/n> y
+```
 
+11. 最后会显示输入的客户端ID，密码和token，进行最后的确认
+
+```
 Configuration complete.
 Options:
 - type: onedrive
@@ -371,7 +413,11 @@ y) Yes this is OK (default)
 e) Edit this remote
 d) Delete this remote
 y/e/d> y
+```
 
+12. 输入 y 创建远程连接，显示如下，输入 q 可以退出配置
+
+```
 Current remotes:
 
 Name                 Type
@@ -386,7 +432,6 @@ c) Copy remote
 s) Set configuration password
 q) Quit config
 e/n/d/r/c/s/q> q
-
 ```
 
 ### 4. 上传和下载测试
