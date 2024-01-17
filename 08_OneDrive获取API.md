@@ -107,3 +107,20 @@ rclone authorize "onedrive" "Client_ID" "Client_secret"
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161757.png" alt="Image Description" width="500">
 </p>
+
+4. cmd窗口返回token
+
+成功后返回的字符串如下，复制`{xxxxxxxxx}`之间的部分
+
+```
+Paste the following into your remote machine --->
+{"access_token":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","expiry":"2024-01-17T17:17:36.4788128+08:00"}
+<---End paste
+```
+
+
+
+
+
+
+
