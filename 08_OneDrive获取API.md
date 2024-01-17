@@ -96,6 +96,10 @@ rclone authorize "onedrive" "Client_ID" "Client_secret"
 
 将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的客户端ID和密码
 
+3. 运行上述命令后会在默认浏览器中打开如下窗口进行确认
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240117-161603.png" alt="Image Description" width="350">
+</p>
 
 
