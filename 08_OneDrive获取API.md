@@ -387,9 +387,9 @@ s) Set configuration password
 q) Quit config
 e/n/d/r/c/s/q> q
 
-
-
 ```
+
+### 4. 上传和下载测试
 
 - 上传测试，替换`do1-1`为上述创建的远程name，提前在onedrive上创建好`01_test/`目录
 
