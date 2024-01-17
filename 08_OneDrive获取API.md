@@ -80,7 +80,7 @@
 
 
 
-# 2. 在本地和云服务器安装配置rclone
+# 2. 在本地获取rclone用于onedrive账户验证token
 
 ### 1. 本地配置rclone
 
@@ -120,7 +120,7 @@ Paste the following into your remote machine --->
 <---End paste
 ```
 
-### 2. 云服务器安装rclone
+# 3. 云服务器安装和配置rclone
 
 Linux/macOS/BSD系统上安装rclone的脚本如下
 
