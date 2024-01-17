@@ -127,7 +127,12 @@ Linux/macOS/BSD系统上安装rclone的脚本如下
 ```
 sudo -v ; curl https://rclone.org/install.sh | sudo bash
 ```
+安装成功后会有如下提示
 
+```
+rclone v1.65.1 has successfully installed.
+Now run "rclone config" for setup. Check https://rclone.org/docs/ for more details.
+```
 
 
 
