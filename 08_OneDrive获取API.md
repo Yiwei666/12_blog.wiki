@@ -76,6 +76,14 @@
 1. OneDrive API 申请：https://kkxz.xyz/index.php/archives/83.html
 2. Onedrive云存储自建API：https://blog.csdn.net/Roger_Spencer/article/details/134001696
 
+# 2. 在本地和云服务器安装配置rclone
+
+### 1. 本地配置rclone
+
+1. 下载rclone
+
+网址：https://rclone.org/downloads/
+
 
 
 
