@@ -86,17 +86,17 @@
 
 1. 下载rclone
 
-网址：https://rclone.org/downloads/
+网址：https://rclone.org/downloads/，选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
 
 2. 解压缩并授权账户
 
-对**rclone-v1.65.1-windows-amd64.zip**进行解压缩，进入到解压缩后的文件夹中代开cmd窗口，运行如下命令
+对rclone压缩包进行解压缩，进入到解压缩后的文件夹中，打开cmd窗口，运行如下命令
 
 ```
 rclone authorize "onedrive" "Client_ID" "Client_secret"
 ```
 
-将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的客户端ID和密码
+将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的`客户端ID和密码`
 
 3. 运行上述命令后会在默认浏览器中打开如下窗口进行确认
 
@@ -104,7 +104,7 @@ rclone authorize "onedrive" "Client_ID" "Client_secret"
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161603.png" alt="Image Description" width="350">
 </p>
 
-点击而接受后会返回如下success的提示
+点击而接受后会返回如下success的提示，并在cmd窗口中返回token，该token之后会被用于云服务器上rclone对于onedrive账号的验证
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161757.png" alt="Image Description" width="500">
@@ -391,7 +391,7 @@ e/n/d/r/c/s/q> q
 
 ### 4. 上传和下载测试
 
-- 上传测试，替换`do1-1`为上述创建的远程name，提前在onedrive上创建好`01_test/`目录
+1. 上传测试，替换`do1-1`为上述创建的远程name，提前在onedrive上创建好`01_test/`目录
 
 在本地创建一个文本文件，然后通过 rclone 工具将该文件复制到远程位置的指定目录下。
 
@@ -402,6 +402,15 @@ echo "Hello, this is a test file" > test.txt && rclone copy test.txt do1-1:01_te
 - `echo "Hello, this is a test file" > test.txt`: 创建一个名为 "test.txt" 的文本文件，并将字符串 "Hello, this is a test file" 写入该文件。
 
 - `rclone copy test.txt do1-1:01_test/`: 使用 rclone 工具将本地的 "test.txt" 文件复制到远程位置 "do1-1" 下的 "01_test" 目录中。
+
+2. 下载测试
+
+将远程位置 `"do1-1:01_test/test.txt"` 下载到当前目录下
+
+```
+rclone copy do1-1:01_test/test.txt ./
+```
+
 
 
 ### 参考资料
