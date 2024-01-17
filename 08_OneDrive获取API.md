@@ -88,7 +88,9 @@
 
 1. 下载rclone
 
-网址：https://rclone.org/downloads/，选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
+网址：https://rclone.org/downloads/，
+
+选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
 
 2. 解压缩并授权账户
 
