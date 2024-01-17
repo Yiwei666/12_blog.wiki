@@ -134,13 +134,23 @@ rclone v1.65.1 has successfully installed.
 Now run "rclone config" for setup. Check https://rclone.org/docs/ for more details.
 ```
 
+### 3. 云服务器配置rclone
+
+```
+rclone config
+```
+
+```
+
+```
+
 
 
 
 
 ### 参考资料
 
-
+- Rclone 进阶使用教程 - 自建私有 API 挂载 OneDrive ：https://p3terx.com/archives/rclone-connect-onedrive-with-selfbuilt-api.html
 
 
 
