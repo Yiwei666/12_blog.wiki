@@ -134,7 +134,7 @@ rclone v1.65.1 has successfully installed.
 Now run "rclone config" for setup. Check https://rclone.org/docs/ for more details.
 ```
 
-### 3. 云服务器配置rclone
+# 3. 云服务器配置rclone
 
 1. 输入如下命令进行rclone配置
 
@@ -434,7 +434,7 @@ q) Quit config
 e/n/d/r/c/s/q> q
 ```
 
-### 4. 上传和下载测试
+### 2. 上传和下载测试
 
 1. 上传测试，替换`do1-1`为上述创建的远程name，提前在onedrive上创建好`01_test/`目录
 
