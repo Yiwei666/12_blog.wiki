@@ -78,6 +78,8 @@
 1. OneDrive API 申请：https://kkxz.xyz/index.php/archives/83.html
 2. Onedrive云存储自建API：https://blog.csdn.net/Roger_Spencer/article/details/134001696
 
+
+
 # 2. 在本地和云服务器安装配置rclone
 
 ### 1. 本地配置rclone
@@ -117,6 +119,21 @@ Paste the following into your remote machine --->
 {"access_token":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","expiry":"2024-01-17T17:17:36.4788128+08:00"}
 <---End paste
 ```
+
+### 2. 云服务器安装rclone
+
+Linux/macOS/BSD系统上安装rclone的脚本如下
+
+```
+sudo -v ; curl https://rclone.org/install.sh | sudo bash
+```
+
+
+
+
+
+
+### 参考资料
 
 
 
