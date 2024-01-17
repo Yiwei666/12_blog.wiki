@@ -86,8 +86,13 @@
 
 网址：https://rclone.org/downloads/
 
+对**rclone-v1.65.1-windows-amd64.zip**进行解压缩，进入到解压缩后的文件夹中代开cmd窗口，运行如下命令
 
+```
+rclone authorize "onedrive" "Client_ID" "Client_secret"
+```
 
+将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的客户端ID和密码
 
 
 
