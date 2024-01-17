@@ -411,6 +411,11 @@ echo "Hello, this is a test file" > test.txt && rclone copy test.txt do1-1:01_te
 rclone copy do1-1:01_test/test.txt ./
 ```
 
+3. 查看远程目录结构
+
+```
+rclone ls do1-1:
+```
 
 
 ### 参考资料
