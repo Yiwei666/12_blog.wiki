@@ -102,4 +102,8 @@ rclone authorize "onedrive" "Client_ID" "Client_secret"
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161603.png" alt="Image Description" width="350">
 </p>
 
+点击而接受后会返回如下success的提示
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240117-161757.png" alt="Image Description" width="500">
+</p>
