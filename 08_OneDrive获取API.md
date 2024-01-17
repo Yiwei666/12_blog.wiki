@@ -1,13 +1,15 @@
 # 1. OneDrive获取API
 
-1. 应用注册
+1. 点击应用注册
+
+登录azure，点击`所有服务`，在`标识`分类中找到`应用注册`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-165811.png" alt="Image Description" width="700">
 </p>
 
 
-2. 新注册
+2. 点击新注册
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171113.png" alt="Image Description" width="700">
