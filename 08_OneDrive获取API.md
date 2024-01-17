@@ -86,6 +86,8 @@
 
 网址：https://rclone.org/downloads/
 
+2. 解压缩并授权账户
+
 对**rclone-v1.65.1-windows-amd64.zip**进行解压缩，进入到解压缩后的文件夹中代开cmd窗口，运行如下命令
 
 ```
