@@ -40,6 +40,8 @@
 
 6. 复制保存客户端密码
 
+注意此处的值对应客户端密码，后续配置rclone时会用到
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173545.png" alt="Image Description" width="700">
 </p>
