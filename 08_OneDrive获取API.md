@@ -80,9 +80,9 @@
 
 
 
-# 2. 在本地获取rclone用于onedrive账户验证token
+# 2. 在本地获取rclone token
 
-### 1. 本地配置rclone
+### 1. 在本地获取rclone用于onedrive账户验证token
 
 1. 下载rclone
 
