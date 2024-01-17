@@ -24,7 +24,7 @@
 
 4. 获取应用程序ID
 
-创建成功后，复制并保存好应用程序ID
+创建成功后，复制并保存好应用程序ID，注意此处的ID为客户端ID，后续配置rclone时会用到
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171926.png" alt="Image Description" width="700">
