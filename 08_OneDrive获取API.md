@@ -134,7 +134,7 @@ rclone v1.65.1 has successfully installed.
 Now run "rclone config" for setup. Check https://rclone.org/docs/ for more details.
 ```
 
-# 3. 云服务器配置rclone
+### 1. 云服务器配置rclone
 
 1. 输入如下命令进行rclone配置
 
