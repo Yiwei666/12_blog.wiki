@@ -484,6 +484,7 @@ rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
 ### 参考资料
 
 - Rclone 进阶使用教程 - 自建私有 API 挂载 OneDrive ：https://p3terx.com/archives/rclone-connect-onedrive-with-selfbuilt-api.html
+- [rclone配置onedrive和google drive上传教程](https://hechuan.me/rclone/)
 
 
 
