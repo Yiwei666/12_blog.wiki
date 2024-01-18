@@ -126,7 +126,7 @@ Paste the following into your remote machine --->
 
 # 3. 云服务器安装和配置rclone
 
-Linux/macOS/BSD系统上安装rclone的脚本如下
+Linux/macOS/BSD系统上安装rclone的脚本如下，查看[官方安装教程](https://rclone.org/install/)
 
 ```
 sudo -v ; curl https://rclone.org/install.sh | sudo bash
