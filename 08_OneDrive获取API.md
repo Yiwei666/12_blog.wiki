@@ -466,6 +466,16 @@ rclone copy do1-1:01_test/test.txt ./
 rclone ls do1-1:
 ```
 
+4. 远程复制
+
+使用 rclone 将本地 `/home/01_html/05_image` 目录下的所有文件复制到 `cc1-1` 远程位置下的 `cc1-1/05_image` 目录下
+
+```
+rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
+```
+
+
+
 
 ### 参考资料
 
