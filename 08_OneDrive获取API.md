@@ -448,9 +448,12 @@ e/n/d/r/c/s/q> q
 echo "Hello, this is a test file" > test.txt && rclone copy test.txt do1-1:01_test/
 ```
 
+其中：
+
 - `echo "Hello, this is a test file" > test.txt`: 创建一个名为 "test.txt" 的文本文件，并将字符串 "Hello, this is a test file" 写入该文件。
 
 - `rclone copy test.txt do1-1:01_test/`: 使用 rclone 工具将本地的 "test.txt" 文件复制到远程位置 "do1-1" 下的 "01_test" 目录中。
+
 
 2. 下载测试
 
@@ -474,6 +477,7 @@ rclone ls do1-1:
 rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
 ```
 
+在 rclone 中，冒号（:）用于指示远程名称和路径的分隔。
 
 
 
