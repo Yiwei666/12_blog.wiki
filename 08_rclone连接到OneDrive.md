@@ -551,6 +551,9 @@ rclone help flags
 
 - 所有可选参数
 
+
+1. `copy`复制相关参数
+
 ```
 Usage:
   rclone help flags [<regexp to match>] [flags]
@@ -594,7 +597,11 @@ Flags for anything which can Copy a file.
       --size-only                                   Skip based on size only, not modtime or checksum
       --streaming-upload-cutoff SizeSuffix          Cutoff for switching to chunked upload if file size is unknown, upload starts after reaching cutoff or when file ends (default 100Ki)
   -u, --update                                      Skip files that are newer on the destination
+```
 
+2. sync同步相关参数
+
+```
 # Sync Flags
 
 Flags just used for `rclone sync`.
@@ -658,7 +665,11 @@ Flags helpful for increasing performance.
       --buffer-size SizeSuffix   In memory buffer size when reading files for each --transfer (default 16Mi)
       --checkers int             Number of checkers to run in parallel (default 8)
       --transfers int            Number of file transfers to run in parallel (default 4)
+```
 
+3. 配置相关参数
+
+```
 # Config Flags
 
 General configuration of rclone.
