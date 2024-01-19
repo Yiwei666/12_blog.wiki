@@ -475,6 +475,7 @@ rclone ls do1-1:
 
 ```
 rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
+rclone copy /home/01_html/09_VOALearningEnglish do1-1:do1-1/09_VOALearningEnglish
 ```
 
 在 rclone 中，冒号（:）用于指示远程名称和路径的分隔。
