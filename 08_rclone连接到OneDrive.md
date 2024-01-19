@@ -480,6 +480,19 @@ rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
 在 rclone 中，冒号（:）用于指示远程名称和路径的分隔。
 
 
+5. 复制可选参数
+
+- 不覆盖已存在的目标文件:
+
+```
+rclone copy --ignore-existing /home/01_html/05_image cc1-1:cc1-1/05_image
+```
+
+- 仅在源文件的修改时间比目标文件新时才复制:
+
+```
+rclone copy --update /home/01_html/05_image cc1-1:cc1-1/05_image
+```
 
 
 ### 3. `cp`命令行参数
