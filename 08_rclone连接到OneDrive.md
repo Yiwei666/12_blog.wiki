@@ -484,7 +484,7 @@ rclone copy /home/01_html/05_image cc1-1:cc1-1/05_image
 
 ### 3. `cp`命令行参数
 
-```sh
+```
 cp --help
 
 Usage: cp [OPTION]... [-T] SOURCE DEST
