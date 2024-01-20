@@ -495,6 +495,22 @@ rclone copy --ignore-existing /home/01_html/05_image cc1-1:cc1-1/05_image
 rclone copy --update /home/01_html/05_image cc1-1:cc1-1/05_image
 ```
 
+6. 使用rclone查看远程路径下的文件数量和大小
+
+```
+rclone size  do1-1:do1-1/42_TheDaily/01_audio
+```
+
+
+
+
+
+
+
+
+
+
+
 
 ### 3. `cp`命令行参数
 
