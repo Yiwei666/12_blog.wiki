@@ -507,9 +507,11 @@ rclone copy --update /home/01_html/05_image cc1-1:cc1-1/05_image
 rclone size  do1-1:do1-1/42_TheDaily/01_audio
 ```
 
+7. 验证服务器是否能够访问Microsoft Graph API
 
-
-
+```
+curl -v https://graph.microsoft.com/v1.0/
+```
 
 
 
