@@ -469,6 +469,12 @@ rclone copy do1-1:01_test/test.txt ./
 rclone ls do1-1:
 ```
 
+rclone 提供了 `rclone tree` 命令，你可以使用这个命令来显示远程目录的树状结构。要查看深度为2的目录，可以使用以下命令：
+
+```
+rclone tree do1-1: --max-depth 2
+```
+
 4. 远程复制
 
 使用 rclone 将本地 `/home/01_html/05_image` 目录下的所有文件复制到 `cc1-1` 远程位置下的 `cc1-1/05_image` 目录下
