@@ -124,7 +124,9 @@ Paste the following into your remote machine --->
 <---End paste
 ```
 
-# 3. 云服务器安装和配置rclone
+# 3. 云服务器安装rclone
+
+### 1. 脚本安装
 
 Linux/macOS/BSD系统上安装rclone的脚本如下，查看[官方安装教程](https://rclone.org/install/)
 
@@ -137,6 +139,45 @@ sudo -v ; curl https://rclone.org/install.sh | sudo bash
 rclone v1.65.1 has successfully installed.
 Now run "rclone config" for setup. Check https://rclone.org/docs/ for more details.
 ```
+
+### 2. 预编译二进制文件手动安装
+
+[官方安装教程](https://rclone.org/install/#linux)
+
+1. 下载及解压缩安装包
+
+```sh
+curl -O https://downloads.rclone.org/rclone-current-linux-amd64.zip
+unzip rclone-current-linux-amd64.zip
+cd rclone-*-linux-amd64
+```
+
+2. 复制二进制文件到云服务器中存放可执行二进制文件的标准目录，并设置权限和组
+
+```sh
+sudo cp rclone /usr/bin/
+sudo chown root:root /usr/bin/rclone
+sudo chmod 755 /usr/bin/rclone
+```
+
+3. 安装 manpage
+
+"Manpage" 是 "manual page" 的缩写，指的是在Unix和类Unix系统上用于提供命令、函数、系统调用等文档的页面。这些页面包含有关特定命令或程序如何使用的详细信息。
+
+```sh
+sudo mkdir -p /usr/local/share/man/man1
+sudo cp rclone.1 /usr/local/share/man/man1/
+sudo mandb
+```
+
+4. 启动
+
+```sh
+rclone config
+```
+
+
+# 4. 云服务器配置rclone
 
 ### 1. 云服务器配置rclone
 
