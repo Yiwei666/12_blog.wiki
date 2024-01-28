@@ -2,7 +2,7 @@
 
 1. 点击应用注册
 
-登录azure，点击`所有服务`，在`标识`分类中找到`应用注册`
+登录[azure](https://azure.microsoft.com/zh-cn/)，点击`所有服务`，在`标识`分类中找到`应用注册`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-165811.png" alt="Image Description" width="700">
