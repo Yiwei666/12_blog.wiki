@@ -191,7 +191,15 @@
 
 1. 安装并配置好anaconda环境变量，参考[教程](https://blog.csdn.net/qq_45659165/article/details/125487136)
 
-2. 
+2. 打开vscode，点击页面右下角 选择语言模式（或 plain text）按钮，在弹出的python解释器路径选项中选择anaconda python即可，如下所示
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240129-203819.png" alt="Image Description" width="800">
+</p>
+
+
+- 参考资料：https://blog.csdn.net/u010206379/article/details/105340457
+
 
 
 [回到顶部](#top)
@@ -208,7 +216,7 @@
 
 ### 1. 安装编译器
 
-在windows系统中安装 MinGW-W64 即可
+在windows系统中安装 MinGW-W64 即可，参考[教程](https://blog.sciencenet.cn/blog-3445569-1353010.html)
 
 
 ### 2. vs code 调试
