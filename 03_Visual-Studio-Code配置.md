@@ -186,8 +186,20 @@
 
 - 参考资料：https://developer.aliyun.com/article/1054510
 
+
+### 2. vscode 设置使用 anaconda python解释器
+
+1. 安装并配置好anaconda环境变量，参考[教程](https://blog.csdn.net/qq_45659165/article/details/125487136)
+
+2. 
+
+
+[回到顶部](#top)
+
+
 # 3. PHP
 
+[回到顶部](#top)
 
 
 
@@ -208,6 +220,9 @@
 3. 选择`调试配置`中的`C/C++: gcc.exe 生成和调试活动文件`
 
 4. 即可在`终端`中看到代码相应输出和交互
+
+
+[回到顶部](#top)
 
 
 # 5. Go
@@ -310,6 +325,7 @@ public class JavaFX_Sample extends Application {
 
 
 
+[回到顶部](#top)
 
 
 ### 参考资料
