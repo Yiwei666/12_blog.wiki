@@ -194,7 +194,7 @@
 2. 打开vscode，点击页面右下角 选择语言模式（或 plain text）按钮，在弹出的python解释器路径选项中选择anaconda python即可，如下所示
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240129-203819.png" alt="Image Description" width="800">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240129-203819.png" alt="Image Description" width="900">
 </p>
 
 
