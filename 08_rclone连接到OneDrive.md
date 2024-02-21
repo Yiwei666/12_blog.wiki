@@ -380,7 +380,7 @@ n) No
 y/n> n
 ```
 
-8. 提示输入token进行验证，将之前获取的`{"xxxxxxxxxxxxxxxxxxxxxx"}`token输入即可
+8. 提示输入token进行验证，将之前获取的`{"xxxxxxxxxxxxxxxxxxxxxx"}`token输入即可（token放在了`D:\onedrive\英语\06_key_token`目录下）
 
 ```
 Option config_token.
