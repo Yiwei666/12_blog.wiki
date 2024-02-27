@@ -563,7 +563,11 @@ curl -v https://graph.microsoft.com/v1.0/
 rclone mkdir do1-1:do1-1/49_CoffeeBreakEnglish
 ```
 
+9. 查看所有远程账号
 
+```
+rclone listremotes
+```
 
 
 
