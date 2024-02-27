@@ -504,6 +504,12 @@ echo "Hello, this is a test file" > test.txt && rclone copy test.txt do1-1:01_te
 rclone copy do1-1:01_test/test.txt ./
 ```
 
+将远程目录下的文件复制到本地指定目录下，忽略本地已经存在的文件
+
+```
+rclone copy --ignore-existing HW-1012:do1-2/01_html/02_douyVideo /home/01_html/01_tecent1017/25_film_videos
+```
+
 3. 查看远程目录结构
 
 ```
