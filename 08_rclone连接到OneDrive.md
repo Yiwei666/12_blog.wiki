@@ -575,6 +575,14 @@ rclone mkdir do1-1:do1-1/49_CoffeeBreakEnglish
 rclone listremotes
 ```
 
+10. 查看系统中当前正在运行的所有`rclone`进程
+
+```sh
+ps aux | grep rclone
+```
+
+
+
 
 
 ### 3. `cp`命令行参数
