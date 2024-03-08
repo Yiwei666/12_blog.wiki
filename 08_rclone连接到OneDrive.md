@@ -2,6 +2,8 @@
 
 1. 点击应用注册
 
+注意：即使已经注册了Microsoft账户，如`hotmail`和`outlook`邮箱，仍需要新注册Azure，包括绑定真实IP所在地区的手机号，否则即使登陆了Azure也无法获得所有权限。另外，对于非学生用户，Azure需要绑定信用卡。
+
 登录[azure](https://azure.microsoft.com/zh-cn/)，点击`所有服务`，在`标识`分类中找到`应用注册`
 
 <p align="center">
