@@ -583,7 +583,11 @@ rclone listremotes
 ps aux | grep rclone
 ```
 
+11. 实现后台指定数量文件的同时上传
 
+```sh
+nohup rclone copy /home/01_html/51_SEND7 cc1-1:cc1-1/51_SEND7 --transfers=16 &
+```
 
 
 
