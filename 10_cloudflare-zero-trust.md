@@ -14,3 +14,24 @@
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-150616.png" alt="Image Description" width="1000">
 </p>
+
+3. 点击Device enrollment下面的`Manage`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-151022.png" alt="Image Description" width="1000">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
