@@ -21,7 +21,11 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-151022.png" alt="Image Description" width="1000">
 </p>
 
+4. 创建一条规则 `Add a rule`
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-151340.png" alt="Image Description" width="1000">
+</p>
 
 
 
