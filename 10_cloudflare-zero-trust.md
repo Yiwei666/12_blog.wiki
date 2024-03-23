@@ -53,7 +53,11 @@
 </p>
 
 
+9. 不要忘记点击页面最下方的`Creat profile`
 
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-153742.png" alt="Image Description" width="1000">
+</p>
 
 
 
