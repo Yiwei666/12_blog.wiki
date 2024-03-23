@@ -88,9 +88,14 @@
 </p>
 
 
+4. 输入团队名称，注意团队名称可以从`Custom Pages`中获取，如下所示
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-234241.png" alt="Image Description" width="300">
+</p>
 
 
-4. 查看cloudflare`团队名称`
+5. 查看cloudflare`团队名称`
 
 首先点击 `Custom Pages`
 
