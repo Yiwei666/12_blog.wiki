@@ -2,6 +2,9 @@
 
 - 前置条件：已注册cloudflare账户并验证过付款信息
 
+
+### 1. Device Enrollment
+
 1. 登录cloudflare账户，点击 `Zero Trust`
 
 <p align="center">
@@ -40,34 +43,39 @@
 </p>
 
 
-7. 返回到上个页面，进行`Device setting`
+### 2. Device Setting
+
+1. 返回到上个页面，进行`Device setting`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-153159.png" alt="Image Description" width="1000">
 </p>
 
-8. 创建一个共享`profile`
+2. 创建一个共享`profile`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-153605.png" alt="Image Description" width="1000">
 </p>
 
 
-9. 不要忘记点击页面最下方的`Creat profile`
+3. 不要忘记点击页面最下方的`Creat profile`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-153742.png" alt="Image Description" width="1000">
 </p>
 
 
-10. 下载 `WARP client` 客户端
+### 3. 安装配置 `WARP client` 客户端
+
+
+1. 下载安装 `WARP client` 客户端
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-165201.png" alt="Image Description" width="1000">
 </p>
 
 
-11. 查看cloudflare`团队名称`
+2. 查看cloudflare`团队名称`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-205602.png" alt="Image Description" width="1000">
