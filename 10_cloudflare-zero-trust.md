@@ -113,13 +113,13 @@
 6. 输入邮箱，注意邮箱后缀符合 Device Enrollment rule 要求
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-234845.png" alt="Image Description" width="1000">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-234845.png" alt="Image Description" width="700">
 </p>
 
 7. 输入邮箱收到的6位验证码
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-235310.png" alt="Image Description" width="1000">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-235310.png" alt="Image Description" width="700">
 </p>
 
 
