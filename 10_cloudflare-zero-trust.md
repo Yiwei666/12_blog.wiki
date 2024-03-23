@@ -123,6 +123,13 @@
 </p>
 
 
+8. 验证后，点击 `open cloudflare warp`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240324-002706.png" alt="Image Description" width="700">
+</p>
+
+
 # 参考资料
 
 1. https://t66y.com/htm_data/2403/7/6241613.html
