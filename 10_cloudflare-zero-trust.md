@@ -40,12 +40,17 @@
 </p>
 
 
-7. 返回到上个页面，进行Device setting
+7. 返回到上个页面，进行`Device setting`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-153159.png" alt="Image Description" width="1000">
 </p>
 
+8. 创建一个共享`profile`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-153605.png" alt="Image Description" width="1000">
+</p>
 
 
 
