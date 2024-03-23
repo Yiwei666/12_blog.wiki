@@ -60,5 +60,10 @@
 </p>
 
 
+10. 下载 `WARP client` 客户端
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-165201.png" alt="Image Description" width="1000">
+</p>
 
 
