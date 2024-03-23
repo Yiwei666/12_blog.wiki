@@ -78,7 +78,7 @@
 2. 安装完成后，点击右下角的`设置`图标，再点击`偏好设置`
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-211424.png" alt="Image Description" width="300">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-212123.png" alt="Image Description" width="300">
 </p>
 
 3. 然后点击`账户`，再点击 `使用 Cloudflare Zero Trust 登录`
