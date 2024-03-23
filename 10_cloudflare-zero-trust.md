@@ -77,6 +77,14 @@
 
 2. 查看cloudflare`团队名称`
 
+首先点击 `Custom Pages`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-210625.png" alt="Image Description" width="1000">
+</p>
+
+然后找到 `Team Domain`
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-205602.png" alt="Image Description" width="1000">
 </p>
