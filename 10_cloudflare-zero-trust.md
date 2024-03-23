@@ -75,15 +75,22 @@
 </p>
 
 
-2. 安装完成后点击右下角的`偏好设置`
+2. 安装完成后，点击右下角的`设置`图标，再点击`偏好设置`
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-211424.png" alt="Image Description" width="200">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-211424.png" alt="Image Description" width="300">
+</p>
+
+3. 然后点击`账户`，再点击 `使用 Cloudflare Zero Trust 登录`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-211621.png" alt="Image Description" width="700">
 </p>
 
 
 
-2. 查看cloudflare`团队名称`
+
+4. 查看cloudflare`团队名称`
 
 首先点击 `Custom Pages`
 
