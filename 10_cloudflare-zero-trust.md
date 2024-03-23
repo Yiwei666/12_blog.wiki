@@ -68,7 +68,7 @@
 ### 3. 安装配置 `WARP client` 客户端
 
 
-1. 下载安装 `WARP client` 客户端
+1. 安装登录 `WARP client` 客户端
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240323-165201.png" alt="Image Description" width="1000">
