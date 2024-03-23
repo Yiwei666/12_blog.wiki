@@ -1,5 +1,7 @@
 # 
 
+- 前置条件：已注册cloudflare账户并验证过付款信息
+
 1. 登录cloudflare账户，点击 Zero Trust
 
 <p align="center">
