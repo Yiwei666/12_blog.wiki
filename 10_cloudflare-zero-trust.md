@@ -5,12 +5,12 @@
 1. 登录cloudflare账户，点击 `Zero Trust`
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-145621.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-145621.png" alt="Image Description" width="1000">
 </p>
 
 
-2. 点击setting 之后，点击 WARE client
+2. 点击setting 之后，点击 WARP client
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240323-150616.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-150616.png" alt="Image Description" width="1000">
 </p>
