@@ -75,6 +75,14 @@
 </p>
 
 
+2. 安装完成后点击右下角的`偏好设置`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-211424.png" alt="Image Description" width="200">
+</p>
+
+
+
 2. 查看cloudflare`团队名称`
 
 首先点击 `Custom Pages`
