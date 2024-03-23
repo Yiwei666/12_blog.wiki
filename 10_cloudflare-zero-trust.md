@@ -110,6 +110,15 @@
 </p>
 
 
+6. 输入邮箱，注意邮箱后缀符合
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240323-234845.png" alt="Image Description" width="1000">
+</p>
+
+
+
+
 # 参考资料
 
 1. https://t66y.com/htm_data/2403/7/6241613.html
