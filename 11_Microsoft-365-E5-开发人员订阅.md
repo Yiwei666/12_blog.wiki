@@ -33,7 +33,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240325-145217.png" alt="Image Description" width="1000">
 </p>
 
-申请失败，微软暂停了该项目的申请
+365 开发人员订阅 申请失败，微软暂停了该项目的申请
 
 
 ### 参考资料
