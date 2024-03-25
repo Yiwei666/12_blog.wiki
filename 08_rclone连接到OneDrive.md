@@ -52,7 +52,7 @@
 
 7. 设置API权限
 
-点击 API权限
+先点击`API权限`，再点击`添加权限`，最后点击 `Microsoft Graph`
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-174848.png" alt="Image Description" width="700">
