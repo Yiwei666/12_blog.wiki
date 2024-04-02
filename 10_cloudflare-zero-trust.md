@@ -1,4 +1,4 @@
-# cloudflare warp安装和配置
+# 1. cloudflare warp安装和配置
 
 - 前置条件：已注册cloudflare账户并验证过付款信息
 
