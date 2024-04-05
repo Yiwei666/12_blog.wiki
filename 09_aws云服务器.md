@@ -30,6 +30,15 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240328-172646.png" alt="Image Description" width="900">
 </p>
 
+- cloudwatch：每个月有3个仪表盘的免费额度
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240405-154137.png" alt="Image Description" width="900">
+</p>
+
+访问CloudWatch：在管理控制台的搜索框中输入`“CloudWatch”`并选择它，以访问CloudWatch服务的主界面。
+
+
 ### 3. Cost Explorer
 
 <p align="center">
