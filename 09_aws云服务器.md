@@ -17,6 +17,13 @@
 
 ### 2. 账单和成本管理
 
+- 点击右上角，查看 `账单和成本管理`
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240405-152601.png" alt="Image Description" width="900">
+</p>
+
+
 - EC2收费项目
 
 <p align="center">
