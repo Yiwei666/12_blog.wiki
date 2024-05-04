@@ -136,6 +136,36 @@ Paste the following into your remote machine --->
 4. 多账户管理：在 rclone 中，你可以为每个 OneDrive 账户配置单独的远程（remote），并使用相同的 Azure 应用程序 ID 和密码完成每个账户的认证过程。这将允许你通过相同的应用程序凭证来访问和管理不同的账户。
 
 
+### 3.  Microsoft 账户查看已授权的应用程序和服务
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240504-185540.png" alt="Image Description" width="700">
+</p>
+
+
+在 Microsoft 账户中，你可以管理已授权的应用程序和服务。这里是如何查看和管理这些授权：
+
+1. 登录 Microsoft 账户：
+- 使用你的 Microsoft 账户登录 Microsoft 账户管理页面，通常可通过 [account.microsoft.com](https://account.microsoft.com/) 访问。
+
+2. 导航到“隐私”选项卡：
+- 登录成功后，点击顶部导航栏中的“隐私”选项卡，或直接访问“隐私”页面。
+
+3. 查看和管理应用权限：
+- 在“隐私”页面的左侧菜单中，选择“应用和服务”。
+- 这将列出你已授权访问 Microsoft 账户信息的应用和服务。
+- 你可以查看每个应用程序的详细信息，包括它们的权限，并选择“移除”取消对特定应用程序的授权。
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240504-185709.png" alt="Image Description" width="700">
+</p>
+
+4. 定期检查：
+- 建议定期检查这个列表，以确保只保留可信应用和服务的权限。如果发现不再使用的应用或可疑授权，及时移除它们。
+
+
+
+
 
 # 3. 云服务器安装rclone
 
@@ -1627,6 +1657,8 @@ Use "rclone help backends" for a list of supported services.
 
 - Rclone 进阶使用教程 - 自建私有 API 挂载 OneDrive ：https://p3terx.com/archives/rclone-connect-onedrive-with-selfbuilt-api.html
 - [rclone配置onedrive和google drive上传教程](https://hechuan.me/rclone/)
+
+
 
 
 
