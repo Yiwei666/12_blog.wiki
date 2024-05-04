@@ -115,7 +115,7 @@ rclone authorize "onedrive" "Client_ID" "Client_secret"
 
 3. 运行上述命令后会在默认浏览器中打开如下窗口进行确认，注意核对邮箱账户。
 
-通常来说会使用Edge浏览器打开如下窗口，并使用Edge已登录的 Microsoft 账户进行授权，所以可以通过登录多个不同 Microsoft 账户来使用同一个应用程序 ID 和密码。
+通常来说会使用**Edge浏览器**打开如下窗口，并使用**Edge已登录的 Microsoft 账户**进行授权，所以可以通过登录多个不同 Microsoft 账户来使用同一个应用程序 ID 和密码。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161603.png" alt="Image Description" width="350">
