@@ -17,18 +17,20 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171113.png" alt="Image Description" width="700">
 </p>
 
+
+- 如果出现以下提示，表明：2024年6月份以前使用 Microsoft 个人账户注册应用程序
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240504-191100.png" alt="Image Description" width="700">
+</p>
+
+
 3. 注册应用程序
 
 填写名称，选择账户类型以及重定向URL，参考图中参数进行设置
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171551.png" alt="Image Description" width="700">
-</p>
-
-如果出现以下提示，表明：2024年6月份以前使用 Microsoft 个人账户注册应用程序
-
-<p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240504-191100.png" alt="Image Description" width="700">
 </p>
 
 
