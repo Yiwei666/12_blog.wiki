@@ -138,11 +138,6 @@ Paste the following into your remote machine --->
 
 ### 3.  Microsoft 账户查看已授权的应用程序和服务
 
-<p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240504-185540.png" alt="Image Description" width="700">
-</p>
-
-
 在 Microsoft 账户中，你可以管理已授权的应用程序和服务。这里是如何查看和管理这些授权：
 
 1. 登录 Microsoft 账户：
@@ -163,8 +158,9 @@ Paste the following into your remote machine --->
 4. 定期检查：
 - 建议定期检查这个列表，以确保只保留可信应用和服务的权限。如果发现不再使用的应用或可疑授权，及时移除它们。
 
-
-
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240504-185540.png" alt="Image Description" width="700">
+</p>
 
 
 # 3. 云服务器安装rclone
