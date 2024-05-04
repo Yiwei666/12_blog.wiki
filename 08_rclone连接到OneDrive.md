@@ -126,6 +126,17 @@ Paste the following into your remote machine --->
 <---End paste
 ```
 
+### 2. 多个 onedrive 账户共用相同`应用程序ID`和`密码`
+
+你可以通过单个 Azure 应用程序 ID 和密码来管理多个 OneDrive 账户。你不需要为每个 OneDrive 账户创建单独的 Azure 应用程序。操作流程如下：
+
+1. 应用程序注册：确保你在 Azure 中已经注册了应用程序，并获得了应用程序 ID（客户端 ID）和密码（客户端密钥）。
+2. 配置权限：为该应用程序配置所需的 API 权限，确保它能够访问每个 OneDrive 账户的必要权限。通常是 Files.ReadWrite 或 Files.ReadWrite.All 权限。
+3. 授权用户：使用 rclone 或其他 OAuth 客户端工具，你可以逐一为每个 OneDrive 账户完成 OAuth 认证过程。这样，每个账户都将获得一个关联的访问令牌和刷新令牌。
+4. 多账户管理：在 rclone 中，你可以为每个 OneDrive 账户配置单独的远程（remote），并使用相同的 Azure 应用程序 ID 和密码完成每个账户的认证过程。这将允许你通过相同的应用程序凭证来访问和管理不同的账户。
+
+
+
 # 3. 云服务器安装rclone
 
 ### 1. 脚本安装
