@@ -26,7 +26,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240504-191100.png" alt="Image Description" width="700">
 </p>
 
-- 其实只要注册一个 Azure 账号，获取`应用程序ID`和`密匙`，使用rclone上传文件到多个 onedrive 账户时是可以共用这一个 应用程序ID 和 密匙 的，不需要注册多个azure账号（注册azure账号需要绑定visa信用卡）。
+- 其实只要注册一个 Azure 账号，获取`应用程序ID`和`密匙`，使用rclone上传文件到多个 onedrive 账户时是可以共用这一个 `应用程序ID` 和 `密匙` 的，不需要注册多个azure账号（注册azure账号需要绑定 visa/Mastercard 信用卡）。
 
 ### 3. 注册应用程序
 
@@ -55,7 +55,7 @@
 
 ### 6. 复制保存客户端密码
 
-注意此处的值对应**客户端密码**，后续配置rclone时会用到。目前密码的长度是40位的。
+注意此处的值对应**客户端密码**，后续配置rclone时会用到。目前密码（值）的长度是40位的。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173545.png" alt="Image Description" width="700">
