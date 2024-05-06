@@ -20,7 +20,7 @@
 </p>
 
 
-- 如果出现以下提示，表明：2024年6月份以前是可以使用 Microsoft 个人账户注册应用程序。
+- 对于部分没有注册Azure的Microsoft账户，以及没有绑定信用卡的Azure账户，或者部分时候的Azure学生账户，可能会出现以下提示，表明：2024年6月份以前是可以使用 Microsoft 个人账户注册应用程序。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240504-191100.png" alt="Image Description" width="700">
