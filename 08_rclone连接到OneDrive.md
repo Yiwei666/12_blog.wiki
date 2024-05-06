@@ -39,7 +39,7 @@
 
 ### 4. 获取应用程序ID
 
-创建成功后，复制并保存好应用程序ID，注意此处的ID为**客户端ID**，后续配置rclone时会用到。目前ID的长度是36位的。
+创建成功后，复制并保存好`应用程序ID`，注意此处的ID为`客户端ID`，后续配置rclone时会用到。目前`ID`的长度是`36`位的。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171926.png" alt="Image Description" width="700">
@@ -55,7 +55,7 @@
 
 ### 6. 复制保存客户端密码
 
-注意此处的值对应**客户端密码**，后续配置rclone时会用到。目前密码（值）的长度是40位的。
+注意此处的`值`对应`客户端密码`，后续配置rclone时会用到。目前密码（值）的长度是`40`位的。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173545.png" alt="Image Description" width="700">
@@ -102,8 +102,8 @@
 1. 下载rclone
 
 - 网址：https://rclone.org/downloads/
-
 - 选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
+
 
 2. 解压缩并授权账户
 
