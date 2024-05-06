@@ -101,29 +101,29 @@
 
 1. 下载rclone
 
-网址：https://rclone.org/downloads/
+- 网址：https://rclone.org/downloads/
 
-选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
+- 选择windows版本的的压缩包`rclone-v1.65.1-windows-amd64.zip`
 
 2. 解压缩并授权账户
 
-对rclone压缩包进行解压缩，进入到解压缩后的文件夹中，打开cmd窗口，运行如下命令
+- 对rclone压缩包进行解压缩，进入到解压缩后的文件夹中，打开cmd窗口，运行如下命令
 
 ```
 rclone authorize "onedrive" "Client_ID" "Client_secret"
 ```
 
-将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的`客户端ID和密码`
+- 将`"Client_ID" "Client_secret"`替换为上述申请OneDrive API时获取的`客户端ID和密码`
 
-3. 运行上述命令后会在默认浏览器中打开如下窗口进行确认，注意核对邮箱账户。
+3. 在edge浏览器中登录 Microsoft 账户（想要进行授权的账户），运行上述命令后会在 edge 浏览器中打开如下窗口进行确认，注意核对邮箱（Microsoft）账户。
 
-通常来说会使用**Edge浏览器**打开如下窗口，并使用**Edge已登录的 Microsoft 账户**进行授权，所以可以通过登录多个不同 Microsoft 账户来使用同一个应用程序 ID 和密码。
+- 通常来说 rclone 会使用**Edge浏览器**打开如下窗口，并使用**Edge已登录的默认 Microsoft 账户**进行授权，所以可以通过登录多个不同 Microsoft 账户来使用同一个应用程序 ID 和密码。
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161603.png" alt="Image Description" width="350">
 </p>
 
-点击而接受后会返回如下success的提示，并在cmd窗口中返回token，该token之后会被用于云服务器上rclone对于onedrive账号的验证
+- 点击而接受后会返回如下success的提示，并在cmd窗口中返回token，该token之后会被用于云服务器上rclone对于onedrive账号的验证
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240117-161757.png" alt="Image Description" width="500">
