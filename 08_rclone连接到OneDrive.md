@@ -1,6 +1,6 @@
 # 1. OneDrive获取API
 
-1. 点击应用注册
+### 1. 点击应用注册
 
 - 注意：即使已经注册了Microsoft账户，如`hotmail`和`outlook`邮箱，仍需要新注册Azure，包括绑定真实IP所在地区的手机号，否则即使登陆了Azure也无法获得所有权限。另外，对于非学生用户，Azure需要绑定信用卡。
 
@@ -13,7 +13,7 @@
 </p>
 
 
-2. 点击新注册
+### 2. 点击新注册
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-171113.png" alt="Image Description" width="700">
@@ -28,7 +28,7 @@
 
 - 其实只要注册一个 Azure 账号，获取`应用程序ID`和`密匙`，使用rclone上传文件到多个 onedrive 账户时是可以共用这一个 应用程序ID 和 密匙 的，不需要注册多个azure账号（注册azure账号需要绑定visa信用卡）。
 
-3. 注册应用程序
+### 3. 注册应用程序
 
 填写名称，选择账户类型以及重定向URL，参考图中参数进行设置
 
@@ -37,7 +37,7 @@
 </p>
 
 
-4. 获取应用程序ID
+### 4. 获取应用程序ID
 
 创建成功后，复制并保存好应用程序ID，注意此处的ID为**客户端ID**，后续配置rclone时会用到。目前ID的长度是36位的。
 
@@ -46,14 +46,14 @@
 </p>
 
 
-5. 点击证书和密码，添加**客户端密码**（有效期24个月）
+### 5. 点击证书和密码，添加**客户端密码**（通常有效期24个月）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173242.png" alt="Image Description" width="700">
 </p>
 
 
-6. 复制保存客户端密码
+### 6. 复制保存客户端密码
 
 注意此处的值对应**客户端密码**，后续配置rclone时会用到。目前密码的长度是40位的。
 
@@ -61,7 +61,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240116-173545.png" alt="Image Description" width="700">
 </p>
 
-7. 设置API权限
+### 7. 设置API权限
 
 先点击`API权限`，再点击`添加权限`，最后点击 `Microsoft Graph`
 
