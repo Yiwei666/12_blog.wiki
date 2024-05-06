@@ -26,7 +26,7 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240504-191100.png" alt="Image Description" width="700">
 </p>
 
-其实只要注册一个Azure账号，获取应用程序ID和密匙，使用rclone上传文件到多个 onedrive 账户时是可以共用这一个 应用程序ID 和 密匙 的，不需要注册多个azure账号（注册azure账号需要绑定visa信用卡）。
+- 其实只要注册一个Azure账号，获取`应用程序ID`和`密匙`，使用rclone上传文件到多个 onedrive 账户时是可以共用这一个 应用程序ID 和 密匙 的，不需要注册多个azure账号（注册azure账号需要绑定visa信用卡）。
 
 3. 注册应用程序
 
