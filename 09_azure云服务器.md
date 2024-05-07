@@ -13,5 +13,5 @@
 4. 登录azure前，注销已经登陆的其他 Microsoft 账号，并删除 Microsoft、onedrive、Azure等相关cookie。
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240507-164323.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240507-164323.png" alt="Image Description" width="900">
 </p>
