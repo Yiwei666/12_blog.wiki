@@ -6,6 +6,15 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240507-172251.png" alt="Image Description" width="900">
 </p>
 
+### 2. 账户类型
+
+如果是 `Microsoft Online Services` 计划，每个月会有 100+15 G 的免费流量
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240507-175434.png" alt="Image Description" width="900">
+</p>
+
+参考资料：https://www.nodeseek.com/post-27943-1
 
 
 # 2. Azure学生订阅续期
