@@ -3,4 +3,15 @@
 
 
 
-# 2. 
+# 2. Azure学生订阅续期
+
+### 1. 注意事项
+
+1. 不要使用`代理`，如果页面加载不出来，可以使用azure搭建的梯子，经测试可以成功续期。
+2. 不要使用固定`IP`和固定的`浏览器`，电脑可以连接`手机热点`进行azure登录和续期
+3. 可能会弹出`手机验证`，务必使用和IP地址所在国家相同的手机号进行验证，不推荐使用重复的手机号
+4. 登录azure前，注销已经登陆的其他 Microsoft 账号，并删除 Microsoft、onedrive、Azure等相关cookie。
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240507-164323.png" alt="Image Description" width="700">
+</p>
