@@ -34,3 +34,17 @@
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240507-171105.png" alt="Image Description" width="900">
 </p>
+
+
+# 3. 创建虚拟机
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240515-200231.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
+
+
