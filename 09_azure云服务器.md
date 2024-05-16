@@ -51,10 +51,10 @@
 
 ### 5. Azure开启MFA
 
-- 开启 Microsoft Authenticator  Push multi-factor authentication (MFA)
+- 开启 `Microsoft Authenticator`  `Push multi-factor authentication` (MFA) 多重身份验证
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240516-214321.png" alt="Image Description" width="700">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-214321.png" alt="Image Description" width="900">
 </p>
 
 # 2. Azure学生订阅续期
