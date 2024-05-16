@@ -6,6 +6,8 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240507-172251.png" alt="Image Description" width="900">
 </p>
 
+参考资料：https://azure.microsoft.com/en-us/pricing/purchase-options/pay-as-you-go/
+
 ### 2. 账户类型
 
 如果是 `Microsoft Customer Agreement`，每个月会有 100+15 G 的免费流量；如果是  `Microsoft Online Services` 计划，似乎只有 15 G流量
