@@ -44,4 +44,14 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-101716.png" alt="Image Description" width="700">
 </p>
 
+### 8. 修改DNS解析记录
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-105202.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
 
