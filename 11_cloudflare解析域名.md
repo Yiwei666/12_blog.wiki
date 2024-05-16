@@ -12,6 +12,11 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-095920.png" alt="Image Description" width="700">
 </p>
 
+### 3. 选择免费计划
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-100302.png" alt="Image Description" width="700">
+</p>
 
 
 
