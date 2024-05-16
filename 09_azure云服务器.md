@@ -22,7 +22,7 @@
 
 参考资料：https://www.nodeseek.com/post-27943-1
 
-### 3. 更新电话、邮箱等信息
+### 3. 更新电话、邮箱等信息（寄账单需要）
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-171834.png" alt="Image Description" width="900">
