@@ -51,7 +51,7 @@
 </p>
 
 
-# 2. SSL/TLS证书获取
+# 2. 始终使用https
 
 ### 1. 点击快速入门
 
@@ -88,5 +88,19 @@
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-110230.png" alt="Image Description" width="700">
 </p>
+
+
+# 3. SSL/TLS证书获取
+
+### 1. 设置严格端到端加密
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-110656.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
 
 
