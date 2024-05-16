@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240507-175434.png" alt="Image Description" width="900">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240507-175434.png" alt="Image Description" width="800">
 </p>
 
 参考资料：https://www.nodeseek.com/post-27943-1
@@ -49,6 +49,13 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-173947.png" alt="Image Description" width="900">
 </p>
 
+### 5. Azure开启MFA
+
+- 开启 Microsoft Authenticator  Push multi-factor authentication (MFA)
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-214321.png" alt="Image Description" width="700">
+</p>
 
 # 2. Azure学生订阅续期
 
