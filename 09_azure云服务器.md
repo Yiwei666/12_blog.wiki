@@ -10,7 +10,7 @@
 
 ### 2. 账户类型
 
-如果是 `Microsoft Customer Agreement`，每个月会有 100+15 G 的免费流量；如果是  `Microsoft Online Services` 计划，似乎只有 15 G流量
+如果是 `Microsoft Customer Agreement`，每个月会有 100+15 G 的免费流量；如果是 `Microsoft Online Services` 计划，似乎只有 15 G流量
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-164537.png" alt="Image Description" width="900">
@@ -31,12 +31,19 @@
 
 ### 4. 剩余额度和费用明细
 
+1. 对于`Microsoft Online Services`用户
+
 网址：https://www.microsoftazuresponsorships.com/
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-172933.png" alt="Image Description" width="700">
 </p>
 
+2. 对于`Microsoft Customer Agreement`用户
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-173947.png" alt="Image Description" width="700">
+</p>
 
 
 # 2. Azure学生订阅续期
