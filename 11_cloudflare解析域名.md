@@ -63,3 +63,18 @@
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-105709.png" alt="Image Description" width="700">
 </p>
 
+
+### 2. 自动https重写
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-105828.png" alt="Image Description" width="700">
+</p>
+
+
+
+
+
+
+
+
+
