@@ -25,11 +25,13 @@
 ### 3. 更新电话、邮箱等信息（寄账单需要）
 
 <p align="center">
-<img src="https://19640810.xyz/05_image/01_imageHost/20240516-171834.png" alt="Image Description" width="900">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-171834.png" alt="Image Description" width="700">
 </p>
 
 
 ### 4. 剩余额度和费用明细
+
+网址：https://www.microsoftazuresponsorships.com/
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-172933.png" alt="Image Description" width="700">
