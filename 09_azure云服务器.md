@@ -29,6 +29,14 @@
 </p>
 
 
+### 4. 剩余额度和费用明细
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-172933.png" alt="Image Description" width="700">
+</p>
+
+
+
 # 2. Azure学生订阅续期
 
 ### 1. 注意事项
