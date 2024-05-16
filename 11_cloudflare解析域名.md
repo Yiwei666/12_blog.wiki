@@ -53,11 +53,13 @@
 
 # 2. SSL/TLS证书获取
 
-### 1. 
+### 1. 点击快速入门
 
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240516-105557.png" alt="Image Description" width="700">
 </p>
 
-
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20240516-105709.png" alt="Image Description" width="700">
+</p>
 
