@@ -64,6 +64,20 @@ AWS EC2云服务器中的"停止实例"和"终止实例"是两种不同的操作
 
 总结来说，"停止实例"可以视为暂时性地关闭实例，不产生计算费用，但保留数据以便将来可能重新启动；而"终止实例"是永久性地删除实例和其部分数据，此操作不可逆。在决定使用哪种操作之前，需要根据你对实例的需求和未来计划来仔细考虑。
 
+- 英文页面操作
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241102-131159.png" alt="Image Description" width="900">
+</p>
+
+- 提示确认
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241102-131237.png" alt="Image Description" width="600">
+</p>
+
+- 中文页面操作
+
 <p align="center">
 <img src="https://19640810.xyz/05_image/01_imageHost/20240328-173701.png" alt="Image Description" width="900">
 </p>
