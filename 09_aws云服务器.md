@@ -76,6 +76,12 @@ AWS EC2云服务器中的"停止实例"和"终止实例"是两种不同的操作
 <img src="https://19640810.xyz/05_image/01_imageHost/20241102-131237.png" alt="Image Description" width="600">
 </p>
 
+- 示例删除后的页面
+
+<p align="center">
+<img src="https://19640810.xyz/05_image/01_imageHost/20241102-131628.png" alt="Image Description" width="900">
+</p>
+
 - 中文页面操作
 
 <p align="center">
